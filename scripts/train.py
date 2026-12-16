@@ -54,7 +54,7 @@ def parse_args(arguments: Sequence[str] | None = None) -> argparse.Namespace:
         "--device",
         choices=("auto", "cpu", "mps"),
         default="auto",
-        help="training device (default: prefer MPS, else CPU)",
+        help="training device (default: prefer CUDA, then MPS, else CPU)",
     )
     parser.add_argument(
         "--resume",
@@ -302,6 +302,8 @@ def _select_device(preference: str) -> torch.device:
         if not torch.backends.mps.is_available():
             raise CliError("MPS was requested but is not available")
         return torch.device("mps")
+    if torch.cuda.is_available():
+        return torch.device("cuda")
     if torch.backends.mps.is_available():
         return torch.device("mps")
     return torch.device("cpu")

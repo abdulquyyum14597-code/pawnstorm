@@ -104,7 +104,13 @@ def main(argv: Sequence[str] | None = None) -> int:
             if selected is None:
                 return 0
         executable = find_stockfish(config.stockfish)
-        device = torch.device("mps" if torch.backends.mps.is_available() else "cpu")
+        device = torch.device(
+            "cuda"
+            if torch.cuda.is_available()
+            else "mps"
+            if torch.backends.mps.is_available()
+            else "cpu"
+        )
         model = ChessLMPlayer.load(selected, device)
         engine = StockfishPlayer.open(executable)
         runner = ChessMatchRunner(
