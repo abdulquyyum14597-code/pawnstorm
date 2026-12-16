@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+
+# Project artifacts
+data/
+checkpoints/
+runs/
+
+# macOS
+.DS_Store
+
+*.egg-info
+*.md
+!README.md
+!AGENTS.md
+*.html
