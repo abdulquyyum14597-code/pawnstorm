@@ -76,4 +76,4 @@ huggingface-cli upload <user>/pawnstorm best.weights.pt
 just check   # lint, format check, typecheck, tests
 ```
 
-Credits: based on [fsmiamoto/chess-lm](https://github.com/fsmiamoto/chess-lm).
+
