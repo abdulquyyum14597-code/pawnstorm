@@ -1,8 +1,8 @@
 import chess
 import torch
-from chess_lm_harness.players import select_legal_move
+from pawnstorm_harness.players import select_legal_move
 
-from chess_lm.vocabulary import Vocabulary
+from pawnstorm.vocabulary import Vocabulary
 
 
 def test_selection_rejects_unmasked_tokens_and_reports_top_five() -> None:

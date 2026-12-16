@@ -1,13 +1,13 @@
 import pytest
 from pydantic import TypeAdapter
 
-from chess_lm.checkpoint import ArtifactError
-from chess_lm.checkpoint.artifact import (
+from pawnstorm.checkpoint import ArtifactError
+from pawnstorm.checkpoint.artifact import (
     ScheduleSchema,
     decode_schedule,
     encode_schedule,
 )
-from chess_lm.policy import LinearWarmupDecay
+from pawnstorm.policy import LinearWarmupDecay
 
 _schedule_adapter = TypeAdapter(ScheduleSchema)
 

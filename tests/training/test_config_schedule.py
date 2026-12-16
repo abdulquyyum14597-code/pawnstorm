@@ -1,6 +1,6 @@
 import pytest
 
-from chess_lm.training import LearningRateSchedule, LinearWarmupDecay
+from pawnstorm.training import LearningRateSchedule, LinearWarmupDecay
 
 
 def accepts_schedule(schedule: LearningRateSchedule) -> float:

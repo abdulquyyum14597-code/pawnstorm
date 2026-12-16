@@ -1,6 +1,6 @@
 import pytest
 
-from chess_lm.vocabulary import Vocabulary
+from pawnstorm.vocabulary import Vocabulary
 
 SPECIAL_TOKENS = [
     "<pad>",

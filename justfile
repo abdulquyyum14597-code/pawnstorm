@@ -8,14 +8,14 @@ setup:
 
 test:
     uv run pytest tests
-    uv run --package chess-lm-harness pytest harness/tests
+    uv run --package pawnstorm-harness pytest harness/tests
 
 lint:
     uv run ruff check .
 
 typecheck:
     uv run mypy src scripts
-    uv run --package chess-lm-harness mypy src harness/src harness/tests
+    uv run --package pawnstorm-harness mypy src harness/src harness/tests
 
 format:
     uv run ruff format .
@@ -32,4 +32,4 @@ smoke:
     uv run python scripts/smoke_model.py
 
 harness *args:
-    uv run --package chess-lm-harness chess-lm-harness --data-dir data "$@"
+    uv run --package pawnstorm-harness pawnstorm-harness --data-dir data "$@"

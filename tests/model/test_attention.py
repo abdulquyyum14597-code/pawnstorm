@@ -1,7 +1,7 @@
 import pytest
 import torch
 
-from chess_lm.model import MultiHeadSelfAttention
+from pawnstorm.model import MultiHeadSelfAttention
 
 
 def test_attention_preserves_shape_and_is_causal() -> None:

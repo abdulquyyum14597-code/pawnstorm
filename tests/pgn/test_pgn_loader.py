@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from chess_lm.pgn import PgnLoader
+from pawnstorm.pgn import PgnLoader
 
 
 def write_pgn_file(tmp_path: Path, contents: str) -> Path:

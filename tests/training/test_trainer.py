@@ -8,18 +8,18 @@ from pathlib import Path
 import pytest
 import torch
 
-from chess_lm.checkpoint import ArtifactError, load_training_checkpoint
-from chess_lm.dataset import ChessDataset, GameSplits, split_fingerprint
-from chess_lm.game import Game, GameResult
-from chess_lm.model import ChessLM, ModelSpec
-from chess_lm.training import (
+from pawnstorm.checkpoint import ArtifactError, load_training_checkpoint
+from pawnstorm.dataset import ChessDataset, GameSplits, split_fingerprint
+from pawnstorm.game import Game, GameResult
+from pawnstorm.model import ChessLM, ModelSpec
+from pawnstorm.training import (
     LinearWarmupDecay,
     Trainer,
     TrainingConfig,
     token_cross_entropy,
 )
-from chess_lm.training import trainer as trainer_module
-from chess_lm.vocabulary import Vocabulary
+from pawnstorm.training import trainer as trainer_module
+from pawnstorm.vocabulary import Vocabulary
 
 
 def make_splits() -> GameSplits:

@@ -13,16 +13,16 @@ from pathlib import Path
 
 import torch
 
-from chess_lm.checkpoint import load_training_checkpoint
-from chess_lm.dataset import ChessDataset, GameSplits, split_fingerprint
-from chess_lm.model import ChessLM, ModelSpec
-from chess_lm.pgn.lichess import LichessLoader
-from chess_lm.training import (
+from pawnstorm.checkpoint import load_training_checkpoint
+from pawnstorm.dataset import ChessDataset, GameSplits, split_fingerprint
+from pawnstorm.model import ChessLM, ModelSpec
+from pawnstorm.pgn.lichess import LichessLoader
+from pawnstorm.training import (
     LinearWarmupDecay,
     Trainer,
     TrainingConfig,
 )
-from chess_lm.vocabulary import Vocabulary
+from pawnstorm.vocabulary import Vocabulary
 
 _TRAINING_DEFAULTS = TrainingConfig()
 

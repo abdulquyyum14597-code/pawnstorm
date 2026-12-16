@@ -1,14 +1,14 @@
 from pathlib import Path
 
 import chess
-from chess_lm_harness import (
+from pawnstorm_harness import (
     DecisionTrace,
     MatchSession,
     MoveCandidate,
     PositionEvaluation,
 )
-from chess_lm_harness.config import MatchSettings
-from chess_lm_harness.match import ChessMatchRunner
+from pawnstorm_harness.config import MatchSettings
+from pawnstorm_harness.match import ChessMatchRunner
 
 
 class FakeModel:

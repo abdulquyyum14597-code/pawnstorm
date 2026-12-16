@@ -3,13 +3,13 @@ requires = ["setuptools>=75"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "chess-lm-harness"
+name = "pawnstorm-harness"
 version = "0.1.0"
 description = "Interactive match harness for ChessLM"
 readme = { text = "Interactive match harness for ChessLM.", content-type = "text/plain" }
 requires-python = ">=3.11"
 dependencies = [
-    "chess-lm",
+    "pawnstorm",
     "pydantic>=2,<3",
     "python-chess>=1.999",
     "rich>=14,<15",
@@ -18,10 +18,10 @@ dependencies = [
 ]
 
 [project.scripts]
-chess-lm-harness = "chess_lm_harness.cli:entrypoint"
+pawnstorm-harness = "pawnstorm_harness.cli:entrypoint"
 
 [tool.uv.sources]
-chess-lm = { workspace = true }
+pawnstorm = { workspace = true }
 
 [tool.setuptools.packages.find]
 where = ["src"]

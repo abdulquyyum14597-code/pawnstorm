@@ -1,6 +1,6 @@
 import chess
 import pytest
-from chess_lm_harness import (
+from pawnstorm_harness import (
     DecisionTrace,
     MatchSession,
     MoveCandidate,

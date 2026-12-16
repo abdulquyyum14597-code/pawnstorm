@@ -3,10 +3,10 @@ from pathlib import Path
 import pytest
 import zstandard
 
-from chess_lm.dataset import ChessDataset
-from chess_lm.game import Game, GameResult
-from chess_lm.pgn import LichessLoader
-from chess_lm.vocabulary import Vocabulary
+from pawnstorm.dataset import ChessDataset
+from pawnstorm.game import Game, GameResult
+from pawnstorm.pgn import LichessLoader
+from pawnstorm.vocabulary import Vocabulary
 
 
 def lichess_pgn(

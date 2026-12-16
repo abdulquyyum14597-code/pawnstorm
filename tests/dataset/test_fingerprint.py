@@ -1,5 +1,5 @@
-from chess_lm.dataset import GameSplits, split_fingerprint
-from chess_lm.game import Game, GameResult
+from pawnstorm.dataset import GameSplits, split_fingerprint
+from pawnstorm.game import Game, GameResult
 
 
 def game(game_id: str, *moves: str) -> Game:

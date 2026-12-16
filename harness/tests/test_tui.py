@@ -2,16 +2,16 @@ import asyncio
 from pathlib import Path
 
 import chess
-from chess_lm_harness import (
+from pawnstorm_harness import (
     DecisionTrace,
     MatchSession,
     MoveCandidate,
     PositionEvaluation,
     RejectedToken,
 )
-from chess_lm_harness.config import MatchSettings
-from chess_lm_harness.match import MoveChoice
-from chess_lm_harness.tui import BroadcastApp
+from pawnstorm_harness.config import MatchSettings
+from pawnstorm_harness.match import MoveChoice
+from pawnstorm_harness.tui import BroadcastApp
 from textual.content import Content
 from textual.widgets import Button, Static
 

@@ -13,10 +13,10 @@ import torch
 from torch.nn import functional as F
 from torch.nn.utils import clip_grad_norm_
 
-from chess_lm.dataset import ChessDataset, TokenCollator
-from chess_lm.model import ChessLM, ModelSpec
-from chess_lm.pgn.lichess import LichessLoader
-from chess_lm.vocabulary import Vocabulary
+from pawnstorm.dataset import ChessDataset, TokenCollator
+from pawnstorm.model import ChessLM, ModelSpec
+from pawnstorm.pgn.lichess import LichessLoader
+from pawnstorm.vocabulary import Vocabulary
 
 _GAME_COUNT = 4
 _LEARNING_RATE = 3e-4

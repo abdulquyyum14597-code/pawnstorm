@@ -2,8 +2,8 @@ from typing import Any, cast
 
 import pytest
 
-from chess_lm.dataset import GameSplits
-from chess_lm.game import Game, GameResult
+from pawnstorm.dataset import GameSplits
+from pawnstorm.game import Game, GameResult
 
 
 def make_game(

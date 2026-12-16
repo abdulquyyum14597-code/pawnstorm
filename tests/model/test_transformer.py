@@ -1,6 +1,6 @@
 import torch
 
-from chess_lm.model import FeedForward, TransformerBlock
+from pawnstorm.model import FeedForward, TransformerBlock
 
 
 def test_feed_forward_and_transformer_block_preserve_model_dimension() -> None:

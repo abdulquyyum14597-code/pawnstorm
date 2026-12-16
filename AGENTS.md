@@ -1,7 +1,7 @@
 # Agent guidance
 
 - Use Conventional Commits.
-- Give substantial components their own package under `src/chess_lm`, with the public API re-exported from `__init__.py`.
+- Give substantial components their own package under `src/pawnstorm`, with the public API re-exported from `__init__.py`.
 - Prefer class-based component APIs when a component represents meaningful policy or state, but avoid classes for trivial stateless operations.
 - Never use `if TYPE_CHECKING`; fix module boundaries and import cycles instead.
 - Don't over unit test things, specially when most of the visible public behavior depends on configuration or input data.

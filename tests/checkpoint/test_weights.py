@@ -5,14 +5,14 @@ from typing import NoReturn
 import pytest
 import torch
 
-from chess_lm.checkpoint import (
+from pawnstorm.checkpoint import (
     ArtifactError,
     load_portable_weights,
     save_portable_state,
     save_portable_weights,
 )
-from chess_lm.model import ChessLM, ModelSpec
-from chess_lm.vocabulary import Vocabulary
+from pawnstorm.model import ChessLM, ModelSpec
+from pawnstorm.vocabulary import Vocabulary
 
 
 def tiny_model(vocabulary: Vocabulary) -> ChessLM:

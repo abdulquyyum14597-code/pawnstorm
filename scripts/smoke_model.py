@@ -8,8 +8,8 @@ from time import perf_counter
 import torch
 from torch.nn import functional as F
 
-from chess_lm.model import ChessLM, ModelSpec
-from chess_lm.vocabulary import Vocabulary
+from pawnstorm.model import ChessLM, ModelSpec
+from pawnstorm.vocabulary import Vocabulary
 
 _SEED = 42
 

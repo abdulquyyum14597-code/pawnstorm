@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pytest
 
-from chess_lm.training import MetricsError, MetricsLog
+from pawnstorm.training import MetricsError, MetricsLog
 
 
 def test_resume_verifies_durable_prefix_and_truncates_abandoned_tail(

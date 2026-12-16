@@ -2,8 +2,8 @@ import asyncio
 from datetime import UTC, datetime
 from pathlib import Path
 
-from chess_lm_harness.tui import WeightsPickerApp
-from chess_lm_harness.weights import WeightArtifact
+from pawnstorm_harness.tui import WeightsPickerApp
+from pawnstorm_harness.weights import WeightArtifact
 
 
 def test_picker_selects_focused_artifact() -> None:

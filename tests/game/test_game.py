@@ -2,7 +2,7 @@ from dataclasses import FrozenInstanceError
 
 import pytest
 
-from chess_lm.game import Game, GameResult
+from pawnstorm.game import Game, GameResult
 
 
 def test_game_is_frozen_and_game_result_has_exact_pgn_values() -> None:

@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-from chess_lm_harness.weights import discover_weights
+from pawnstorm_harness.weights import discover_weights
 
 
 def test_discovery_filters_and_sorts_without_loading(tmp_path: Path) -> None:
