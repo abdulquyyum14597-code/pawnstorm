@@ -27,7 +27,7 @@ from pawnstorm.model import ChessLM
 from pawnstorm.policy import LearningRateSchedule, TrainingConfig
 from pawnstorm.vocabulary import Vocabulary
 
-ARTIFACT_KIND = "pawnstorm.checkpoint"
+ARTIFACT_KIND = "chess_lm.checkpoint"
 ARTIFACT_VERSION = 1
 SHUFFLE_POLICY = "epoch-seed-v1"
 
@@ -125,7 +125,7 @@ def load_training_checkpoint(
         ) from error
 
     if schema.artifact.kind != ARTIFACT_KIND:
-        raise ArtifactError("artifact kind is not pawnstorm.checkpoint")
+        raise ArtifactError("artifact kind is not chess_lm.checkpoint")
     if (
         schema.vocabulary.size != len(vocabulary)
         or schema.vocabulary.sha256 != vocabulary.sha256

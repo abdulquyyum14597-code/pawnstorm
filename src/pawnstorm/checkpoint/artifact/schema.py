@@ -45,11 +45,11 @@ class ArtifactSchema(BaseModel):
 
 
 class PortableArtifactSchema(ArtifactSchema):
-    kind: Literal["pawnstorm.weights"]
+    kind: Literal["chess_lm.weights"]
 
 
 class CheckpointArtifactSchema(ArtifactSchema):
-    kind: Literal["pawnstorm.checkpoint"]
+    kind: Literal["chess_lm.checkpoint"]
 
 
 class VocabularySchema(BaseModel):

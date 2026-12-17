@@ -14,7 +14,7 @@ from pawnstorm.checkpoint.tensors import model_state_on_cpu
 from pawnstorm.model import ChessLM, ModelSpec
 from pawnstorm.vocabulary import Vocabulary
 
-_ARTIFACT_KIND = "pawnstorm.weights"
+_ARTIFACT_KIND = "chess_lm.weights"
 _ARTIFACT_VERSION = 1
 
 
@@ -120,7 +120,7 @@ def _read_portable_weights(
         raise ArtifactError(f"portable weights schema is invalid: {error}") from error
 
     if schema.artifact.kind != _ARTIFACT_KIND:
-        raise ArtifactError("artifact kind is not pawnstorm.weights")
+        raise ArtifactError("artifact kind is not chess_lm.weights")
     if (
         schema.vocabulary.size != len(vocabulary)
         or schema.vocabulary.sha256 != vocabulary.sha256
