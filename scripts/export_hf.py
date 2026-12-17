@@ -87,8 +87,6 @@ def main(weights_path: str, out_dir: str) -> None:
     )
     assert hf_tok("e2e4 e7e5 g1f3")["input_ids"] == ids[0].tolist()
 
-    # Chat requests pass the last user message through as the move list.
-    hf_tok.chat_template = "{{ bos_token }}{{ messages[-1]['content'] }}"
     model.save_pretrained(out_dir, safe_serialization=True)
     hf_tok.save_pretrained(out_dir)
     # transformers 5 writes tokenizer_class "TokenizersBackend", which vLLM's transformers 4.x can't load.
@@ -96,6 +94,8 @@ def main(weights_path: str, out_dir: str) -> None:
     cfg = json.loads(cfg_path.read_text())
     cfg["tokenizer_class"] = "PreTrainedTokenizerFast"
     cfg.pop("backend", None)
+    # Chat requests pass the last user message through as the move list (kept inline for vLLM).
+    cfg["chat_template"] = "{{ bos_token }}{{ messages[-1]['content'] }}"
     cfg_path.write_text(json.dumps(cfg, indent=2))
     nxt = model(ids).logits[0, -1].argmax().item()
     print(f"saved to {out_dir}; after e2e4 e7e5 g1f3 the model plays {hf_tok.decode([nxt])}")
